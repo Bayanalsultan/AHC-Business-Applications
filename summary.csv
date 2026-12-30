@@ -1,0 +1,5 @@
+metric,count
+total_leads,10
+rejected_leads,2
+duplicate_emails_removed,2
+leads_ready_for_import,6
